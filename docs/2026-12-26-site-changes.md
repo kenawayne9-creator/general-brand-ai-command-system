@@ -1,0 +1,30 @@
+# generalbrandco.com changes, Dec 26, 2026
+
+Made through the Shopify connector, on the theme "General Brand live" (formerly "NEW Compound page - tap Publish (Dec 16)"). Every theme change was published.
+
+## Store data
+
+- Product names in normal letters: General Brand Tee, Heavy Blend General Brand Hoodie, Kids General Brand Tee, Kids General Shirt, The Compound Studio Session, Videography, Photos, The Standard Studio Rental. Web addresses unchanged.
+- Google text: The Standard Media Marketing page got a title and description, the Turkey Necks Plate got a title, and the rental description no longer says "through December".
+- Marketing page address: `/pages/standard-media-market` became `/pages/standard-media-marketing`, with a redirect from the old address.
+- Main menu: tab names in normal letters, and Seaux Kirstenn Bowls moved up to third, right after The Standard Giveaway.
+- New products: Private Access ($100), Content Creator ($300) and General Elite ($600) memberships, each covering the first month, published to the online store.
+
+## Theme
+
+- Home: removed the "Don't miss out" and "On camera" labels. The Available Deals block now hides itself once every deal has ended.
+- Compound page: a "Pay your first month" button on each membership card.
+- Menu style: normal letters, tighter spacing.
+- Motion: the letter-by-letter effect is on main titles (h1) only. On the Standard pages, reveals take 0.28s without blur, and hero text and buttons show up within about 0.4s. Phones set to reduce motion skip it.
+- Theme links and settings that used the old marketing address now use the new one.
+
+## Checked on the live site
+
+- All three membership buttons show on phone and laptop, and each opens its own product page.
+- The old marketing address redirects to the new one.
+
+## Still open
+
+- On a 1366px laptop the menu still wraps to 3 rows. The fix would be the drafted "Header menu (grouped)", but that changes the tab layout, so it's the owner's call.
+- No test checkout of a membership yet.
+- Waiting on the owner: January deals, what makes the two kids shirts different, bowl prices, Compound closed days, real photos, approved reviews, and deleting old draft themes in Shopify admin.
