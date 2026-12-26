@@ -18,6 +18,12 @@ Made through the Shopify connector, on the theme "General Brand live" (formerly 
 - Motion: the letter-by-letter effect is on main titles (h1) only. On the Standard pages, reveals take 0.28s without blur, and hero text and buttons show up within about 0.4s. Phones set to reduce motion skip it.
 - Theme links and settings that used the old marketing address now use the new one.
 
+## Grouped menu (approved by the owner)
+
+- The header now uses "Header menu (grouped)": Giveaway, Studios (The Standard, The Compound, Pop-Up Shop), Media & Marketing (Video & Photo, Media Marketing), Shop (Apparel, Merchandise), Partners (Seaux Kirstenn Bowls, Seauxkrafty Co), Music, Contact.
+- On a 1366px laptop it fits on one row, and the Studios dropdown opens (see `site-check/laptop-home-grouped-menu.png`). The phone tab strip still uses "Main menu", so every business shows there.
+- Remove the Giveaway tab from the grouped menu after the drawing closes on Dec 28.
+
 ## Checked on the live site
 
 - All three membership buttons show on phone and laptop, and each opens its own product page.
@@ -25,6 +31,5 @@ Made through the Shopify connector, on the theme "General Brand live" (formerly 
 
 ## Still open
 
-- On a 1366px laptop the menu still wraps to 3 rows. The fix would be the drafted "Header menu (grouped)", but that changes the tab layout, so it's the owner's call.
 - No test checkout of a membership yet.
 - Waiting on the owner: January deals, what makes the two kids shirts different, bowl prices, Compound closed days, real photos, approved reviews, and deleting old draft themes in Shopify admin.
