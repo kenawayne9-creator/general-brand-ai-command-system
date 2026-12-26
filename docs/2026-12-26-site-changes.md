@@ -33,3 +33,10 @@ Made through the Shopify connector, on the theme "General Brand live" (formerly 
 
 - No test checkout of a membership yet.
 - Waiting on the owner: January deals, what makes the two kids shirts different, bowl prices, Compound closed days, real photos, approved reviews, and deleting old draft themes in Shopify admin.
+
+## Seaux Kirstenn Bowls first (owner's request)
+
+- Both menus now start with Seaux Kirstenn Bowls. In the grouped laptop menu it has its own tab and is no longer under Partners.
+- Menu spacing was tightened between 990px and 1599px so it stays on one row.
+- The phone tab strip no longer auto-scrolls on the home page, so her tab shows in full.
+- This replaces the menu order described above.
