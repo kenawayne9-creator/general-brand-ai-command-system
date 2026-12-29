@@ -40,3 +40,10 @@ Made through the Shopify connector, on the theme "General Brand live" (formerly 
 - Menu spacing was tightened between 990px and 1599px so it stays on one row.
 - The phone tab strip no longer auto-scrolls on the home page, so her tab shows in full.
 - This replaces the menu order described above.
+
+## Giveaway tab removed (Dec 29, owner's request)
+
+- Removed "Giveaway" from "Header menu (grouped)" and "The Standard Giveaway" from "Main menu". The giveaway page is still published.
+- The menus had other changes by then (Rentals, KNYXX Interactive, a Seaux Kirstenn dropdown, Home); those were kept. This replaces the menu order described above.
+- Checked on the live site: the tab is gone on laptop and phone.
+- Still advertising the closed giveaway, not changed: the announcement bar ("The Standard Giveaway: win a free booking"), on every page checked.
